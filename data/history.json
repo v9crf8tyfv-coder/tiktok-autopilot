@@ -2541,5 +2541,11 @@
     "heure": 18,
     "sujet": "Fait du jour : Benoît Assou-Ekotto",
     "source": "template"
+  },
+  {
+    "date": "2026-11-28",
+    "heure": 21,
+    "sujet": "Les secrets méconnus de Clint Eastwood qui inspirent le rap français aujourd'hui",
+    "source": "groq+wiki"
   }
 ]
