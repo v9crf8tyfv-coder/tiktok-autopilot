@@ -263,12 +263,27 @@ sur ce sujet. N'invente AUCUN chiffre/date/citation précis ; dans le doute, res
 """
 
 
-def gen_with_llm(env, niche, subject, source, history):
+def _youtube_vibe(yt_popular):
+    """Petit bloc : les sujets/formats qui font le plus de vues sur YouTube maintenant."""
+    if not yt_popular:
+        return ""
+    lines = []
+    for v in yt_popular[:8]:
+        if v.get("titre"):
+            lines.append("- %s (%s vues)" % (v["titre"], v.get("vues", "?")))
+    if not lines:
+        return ""
+    return ("\n\nVIDÉOS LES PLUS VUES SUR YOUTUBE EN CE MOMENT (inspire-toi des SUJETS et FORMATS "
+            "qui cartonnent, le ton, l'angle — SANS copier ni changer ton sujet imposé) :\n"
+            + "\n".join(lines))
+
+
+def gen_with_llm(env, niche, subject, source, history, yt_popular=None):
     today = datetime.date.today().isoformat()
     # source tronquée (économie de tokens : la limite Groq gratuite est par minute)
     src = (source or "")[:900] or ("(pas de source fiable — n'utilise QUE des faits TRÈS "
                                    "connus et incontestables, n'invente aucun chiffre/date précis)")
-    base = PROMPT.format(niche=niche, date=today, subject=subject, source=src)
+    base = PROMPT.format(niche=niche, date=today, subject=subject, source=src) + _youtube_vibe(yt_popular)
     best = None
     # 2 essais max : on garde le plus long (la durée est recalée ensuite dans make_video)
     for attempt in range(2):
@@ -384,7 +399,8 @@ def main():
             if not subject:
                 raise RuntimeError("aucun sujet tendance exploitable")
             print("   sujet imposé: %s (%s)" % (subject, "ancré Wikipédia" if src_text else "sans source"))
-            data = gen_with_llm(env, niche, subject, src_text, history)
+            data = gen_with_llm(env, niche, subject, src_text, history,
+                                yt_popular=trends.get("youtube_popular"))
             data.setdefault("sujet", subject)
             source = prov + ("+wiki" if src_text else "")
     except Exception as e:
