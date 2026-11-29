@@ -93,12 +93,46 @@ def reddit_top(subreddit, limit=10, period="day"):
     return out
 
 
+def youtube_popular(limit=15):
+    """Vidéos YouTube les plus VUES/LIKÉES en ce moment (FR + BE). Nécessite YOUTUBE_API_KEY."""
+    key = os.environ.get("YOUTUBE_API_KEY", "").strip()
+    if not key:
+        return []
+    out = []
+    seen = set()
+    for region in ("FR", "BE"):
+        try:
+            r = requests.get("https://www.googleapis.com/youtube/v3/videos", params={
+                "part": "snippet,statistics", "chart": "mostPopular",
+                "regionCode": region, "maxResults": 20, "key": key,
+            }, timeout=20)
+            for it in r.json().get("items", []):
+                s = it.get("snippet", {}); st = it.get("statistics", {})
+                title = s.get("title", "")
+                if not title or title in seen:
+                    continue
+                seen.add(title)
+                out.append({
+                    "titre": re.sub(r"\s+", " ", title)[:120],
+                    "chaine": s.get("channelTitle", ""),
+                    "vues": int(st.get("viewCount", 0)),
+                    "likes": int(st.get("likeCount", 0)),
+                    "categorie": s.get("categoryId", ""),
+                })
+        except Exception as e:
+            out.append({"erreur": "youtube/%s: %s" % (region, e)})
+    out = [o for o in out if "erreur" not in o]
+    out.sort(key=lambda o: o.get("vues", 0), reverse=True)
+    return out[:limit]
+
+
 def main():
     today = datetime.date.today().isoformat()
     result = {
         "date": today,
         "google_trends_fr": google_trends_fr(),
         "wikipedia_top_fr": wikipedia_top_fr(),
+        "youtube_popular": youtube_popular(),
         "reddit": {},
     }
     # Reddit bloque parfois les requêtes anonymes : purement optionnel
