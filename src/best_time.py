@@ -10,13 +10,13 @@ import json
 
 # Pour chaque jour (0 = lundi) : les heures FR où l'on publie (midi / soir / nuit).
 DAILY_SLOTS = {
-    0: [12, 18, 21],   # lundi
-    1: [12, 18, 21],   # mardi
-    2: [12, 18, 21],   # mercredi
-    3: [12, 18, 21],   # jeudi
-    4: [12, 18, 21],   # vendredi
-    5: [11, 18, 21],   # samedi
-    6: [12, 19, 21],   # dimanche
+    0: [7, 8, 12, 18, 21],   # lundi
+    1: [7, 8, 12, 18, 21],   # mardi
+    2: [7, 8, 12, 18, 21],   # mercredi
+    3: [7, 8, 12, 18, 21],   # jeudi
+    4: [7, 8, 12, 18, 21],   # vendredi
+    5: [7, 8, 11, 18, 21],   # samedi
+    6: [7, 8, 12, 19, 21],   # dimanche
 }
 
 
