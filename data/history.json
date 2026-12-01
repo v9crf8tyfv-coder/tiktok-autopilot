@@ -2589,5 +2589,11 @@
     "heure": 18,
     "sujet": "Fait du jour : Chinatown (film)",
     "source": "template"
+  },
+  {
+    "date": "2026-12-01",
+    "heure": 21,
+    "sujet": "Les faits méconnus de Skyfall et leur impact sur la culture rap français",
+    "source": "groq+wiki"
   }
 ]
