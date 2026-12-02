@@ -2607,5 +2607,11 @@
     "heure": 18,
     "sujet": "Jack Mimoun et les Secrets de Val Verde",
     "source": "groq+wiki"
+  },
+  {
+    "date": "2026-12-02",
+    "heure": 21,
+    "sujet": "Fait du jour : Michael Caine",
+    "source": "template"
   }
 ]
