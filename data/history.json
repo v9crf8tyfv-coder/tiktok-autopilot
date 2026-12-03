@@ -2619,5 +2619,11 @@
     "heure": 12,
     "sujet": "Fait du jour : Warren Buffett",
     "source": "template"
+  },
+  {
+    "date": "2026-12-03",
+    "heure": 18,
+    "sujet": "Parcours d'Isabelle Ithurburu, du journalisme sportif à la co‑animation du journal de 13h",
+    "source": "groq+wiki"
   }
 ]
