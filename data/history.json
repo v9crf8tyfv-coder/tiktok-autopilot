@@ -2649,5 +2649,11 @@
     "heure": 21,
     "sujet": "Fait du jour : Chi McBride",
     "source": "template"
+  },
+  {
+    "date": "2026-12-05",
+    "heure": 11,
+    "sujet": "L'Affaire Thomas Crown, le thriller de 1968 qui a tout changé",
+    "source": "groq+wiki"
   }
 ]
