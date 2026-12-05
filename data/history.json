@@ -2661,5 +2661,11 @@
     "heure": 18,
     "sujet": "Fait du jour : L'Affaire Thomas Crown (film, 1968)",
     "source": "template"
+  },
+  {
+    "date": "2026-12-05",
+    "heure": 21,
+    "sujet": "Les étapes méconnues de la carrière de Constance Gay jusqu'à Flashback 2025",
+    "source": "groq+wiki"
   }
 ]
