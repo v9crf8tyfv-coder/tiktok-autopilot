@@ -2691,5 +2691,11 @@
     "heure": 18,
     "sujet": "Fait du jour : En fanfare",
     "source": "template"
+  },
+  {
+    "date": "2026-12-07",
+    "heure": 21,
+    "sujet": "L'ascension méconnue du musicien américain derrière Cock Robin",
+    "source": "groq+wiki"
   }
 ]
