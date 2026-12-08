@@ -2703,5 +2703,11 @@
     "heure": 12,
     "sujet": "Fait du jour : Francis Heaulme",
     "source": "template"
+  },
+  {
+    "date": "2026-12-08",
+    "heure": 18,
+    "sujet": "Découverte choc du syndrome de Klinefelter et ses impacts méconnus",
+    "source": "groq+wiki"
   }
 ]
