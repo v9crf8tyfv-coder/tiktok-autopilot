@@ -2715,5 +2715,11 @@
     "heure": 21,
     "sujet": "Fait du jour : Vincent Bolloré",
     "source": "template"
+  },
+  {
+    "date": "2026-12-09",
+    "heure": 12,
+    "sujet": "Love Actually",
+    "source": "groq+wiki"
   }
 ]
