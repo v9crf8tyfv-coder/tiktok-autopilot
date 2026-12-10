@@ -2745,5 +2745,11 @@
     "heure": 12,
     "sujet": "Danse avec les Stars, l'émission française qui a débuté en 2011",
     "source": "groq+wiki"
+  },
+  {
+    "date": "2026-12-10",
+    "heure": 18,
+    "sujet": "Fait du jour : Famille Morel-Journel",
+    "source": "template"
   }
 ]
