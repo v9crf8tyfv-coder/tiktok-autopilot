@@ -2751,5 +2751,11 @@
     "heure": 18,
     "sujet": "Fait du jour : Famille Morel-Journel",
     "source": "template"
+  },
+  {
+    "date": "2026-12-10",
+    "heure": 21,
+    "sujet": "Analyse du film \"Le Goût des autres\" et ses liens inattendus avec le rap français",
+    "source": "groq+wiki"
   }
 ]
