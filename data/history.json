@@ -2769,5 +2769,11 @@
     "heure": 18,
     "sujet": "Fait du jour : Ginette Kolinka",
     "source": "template"
+  },
+  {
+    "date": "2026-12-11",
+    "heure": 21,
+    "sujet": "Le parcours méconnu du batteur de Téléphone, Richard Kolinka",
+    "source": "groq+wiki"
   }
 ]
