@@ -2787,5 +2787,11 @@
     "heure": 18,
     "sujet": "Fait du jour : LP (chanteuse)",
     "source": "template"
+  },
+  {
+    "date": "2026-12-12",
+    "heure": 21,
+    "sujet": "Marie Curie, la première femme double Nobel, sous le feu des projecteurs rap français",
+    "source": "groq+wiki"
   }
 ]
