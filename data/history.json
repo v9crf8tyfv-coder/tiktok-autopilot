@@ -2799,5 +2799,11 @@
     "heure": 12,
     "sujet": "Fait du jour : Miss France",
     "source": "template"
+  },
+  {
+    "date": "2026-12-13",
+    "heure": 19,
+    "sujet": "Les faits surprenants sur la carrière de Jean‑Pierre Foucault",
+    "source": "groq+wiki"
   }
 ]
