@@ -2853,5 +2853,11 @@
     "heure": 18,
     "sujet": "Fait du jour : Raoni Metuktire",
     "source": "template"
+  },
+  {
+    "date": "2026-12-16",
+    "heure": 21,
+    "sujet": "Les révélations méconnues d'Avengers: Doomsday, le 39e MCU",
+    "source": "groq+wiki"
   }
 ]
