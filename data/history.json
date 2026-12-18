@@ -2877,5 +2877,11 @@
     "heure": 21,
     "sujet": "Fait du jour : Mystère à Venise",
     "source": "template"
+  },
+  {
+    "date": "2026-12-18",
+    "heure": 12,
+    "sujet": "Les secrets derrière le film Incendies de Denis Villeneuve",
+    "source": "groq+wiki"
   }
 ]
