@@ -2895,5 +2895,11 @@
     "heure": 21,
     "sujet": "Découverte des faits méconnus du film Incendies de Denis Villeneuve",
     "source": "groq+wiki"
+  },
+  {
+    "date": "2026-12-19",
+    "heure": 11,
+    "sujet": "Fait du jour : William Sheller",
+    "source": "template"
   }
 ]
