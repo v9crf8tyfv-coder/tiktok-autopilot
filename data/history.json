@@ -2907,5 +2907,11 @@
     "heure": 18,
     "sujet": "Fait du jour : Alexandre le Bienheureux",
     "source": "template"
+  },
+  {
+    "date": "2026-12-19",
+    "heure": 21,
+    "sujet": "Comment l'actrice Geneviève Bujold a influencé la culture rap française.",
+    "source": "groq+wiki"
   }
 ]
