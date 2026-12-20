@@ -2913,5 +2913,11 @@
     "heure": 21,
     "sujet": "Comment l'actrice Geneviève Bujold a influencé la culture rap française.",
     "source": "groq+wiki"
+  },
+  {
+    "date": "2026-12-20",
+    "heure": 12,
+    "sujet": "Fait du jour : La Saint-Pierre de Milizac",
+    "source": "template"
   }
 ]
