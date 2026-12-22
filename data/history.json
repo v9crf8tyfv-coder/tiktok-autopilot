@@ -2955,5 +2955,11 @@
     "heure": 18,
     "sujet": "Fait du jour : Mon petit doigt m'a dit (film)",
     "source": "template"
+  },
+  {
+    "date": "2026-12-22",
+    "heure": 21,
+    "sujet": "Les faits méconnus du film Astérix : Le Secret de la potion magique (2018)",
+    "source": "groq+wiki"
   }
 ]
