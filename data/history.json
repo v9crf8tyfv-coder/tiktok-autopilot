@@ -2961,5 +2961,11 @@
     "heure": 21,
     "sujet": "Les faits méconnus du film Astérix : Le Secret de la potion magique (2018)",
     "source": "groq+wiki"
+  },
+  {
+    "date": "2026-12-23",
+    "heure": 12,
+    "sujet": "Fait du jour : Amine Kessaci",
+    "source": "template"
   }
 ]
