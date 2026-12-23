@@ -2973,5 +2973,11 @@
     "heure": 18,
     "sujet": "Fait du jour : George Michael",
     "source": "template"
+  },
+  {
+    "date": "2026-12-23",
+    "heure": 21,
+    "sujet": "Les faits méconnus d'Avengers: Endgame, le film phare de la phase trois MCU",
+    "source": "groq+wiki"
   }
 ]
