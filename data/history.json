@@ -3009,5 +3009,11 @@
     "heure": 18,
     "sujet": "Fait du jour : Cédric Doumbè",
     "source": "template"
+  },
+  {
+    "date": "2026-12-25",
+    "heure": 21,
+    "sujet": "Les Nouvelles Mésaventures de Cliff Booth, suite de Once Upon a Time… in Hollywood",
+    "source": "groq+wiki"
   }
 ]
