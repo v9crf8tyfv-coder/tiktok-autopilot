@@ -3039,5 +3039,11 @@
     "heure": 12,
     "sujet": "Fait du jour : N'oubliez pas les paroles !",
     "source": "template"
+  },
+  {
+    "date": "2026-12-27",
+    "heure": 21,
+    "sujet": "Dominic McLaughlin, né en 2014, devient le premier Harry Potter britannique en 2025.",
+    "source": "groq+wiki"
   }
 ]
