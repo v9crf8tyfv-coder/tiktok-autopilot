@@ -3051,5 +3051,11 @@
     "heure": 12,
     "sujet": "Fait du jour : La Grande Vadrouille",
     "source": "template"
+  },
+  {
+    "date": "2026-12-28",
+    "heure": 18,
+    "sujet": "La vie cachée de l'actrice Marie Dubois, de ses débuts à son combat contre la sclérose en plaques",
+    "source": "groq+wiki"
   }
 ]
