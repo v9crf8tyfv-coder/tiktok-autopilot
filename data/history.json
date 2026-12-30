@@ -3093,5 +3093,11 @@
     "heure": 18,
     "sujet": "Fait du jour : Joseph Menconi",
     "source": "template"
+  },
+  {
+    "date": "2026-12-30",
+    "heure": 21,
+    "sujet": "Les Éternels, leurs 7 000 ans d’ombre et l’émergence post‑Endgame",
+    "source": "groq+wiki"
   }
 ]
