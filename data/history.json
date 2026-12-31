@@ -3111,5 +3111,11 @@
     "heure": 18,
     "sujet": "Les secrets méconnus du film Elizabeth (1998) qui résonnent encore aujourd'hui",
     "source": "groq+wiki"
+  },
+  {
+    "date": "2026-12-31",
+    "heure": 21,
+    "sujet": "Fait du jour : Alain Jérôme",
+    "source": "template"
   }
 ]
