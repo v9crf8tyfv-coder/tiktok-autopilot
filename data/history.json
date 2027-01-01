@@ -3117,5 +3117,11 @@
     "heure": 21,
     "sujet": "Fait du jour : Alain Jérôme",
     "source": "template"
+  },
+  {
+    "date": "2027-01-01",
+    "heure": 12,
+    "sujet": "Les secrets méconnus du film King Kong (2005) qui explosent les mythes.",
+    "source": "groq+wiki"
   }
 ]
