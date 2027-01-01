@@ -3129,5 +3129,11 @@
     "heure": 18,
     "sujet": "Fait du jour : Sabrina Agresti-Roubache",
     "source": "template"
+  },
+  {
+    "date": "2027-01-01",
+    "heure": 21,
+    "sujet": "Les secrets méconnus du remake de King Kong (2005) de Peter Jackson",
+    "source": "groq+wiki"
   }
 ]
