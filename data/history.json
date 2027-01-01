@@ -3123,5 +3123,11 @@
     "heure": 12,
     "sujet": "Les secrets méconnus du film King Kong (2005) qui explosent les mythes.",
     "source": "groq+wiki"
+  },
+  {
+    "date": "2027-01-01",
+    "heure": 18,
+    "sujet": "Fait du jour : Sabrina Agresti-Roubache",
+    "source": "template"
   }
 ]
