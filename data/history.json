@@ -3135,5 +3135,11 @@
     "heure": 21,
     "sujet": "Les secrets méconnus du remake de King Kong (2005) de Peter Jackson",
     "source": "groq+wiki"
+  },
+  {
+    "date": "2027-01-02",
+    "heure": 11,
+    "sujet": "Fait du jour : Tugan Sokhiev",
+    "source": "template"
   }
 ]
