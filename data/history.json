@@ -3141,5 +3141,11 @@
     "heure": 11,
     "sujet": "Fait du jour : Tugan Sokhiev",
     "source": "template"
+  },
+  {
+    "date": "2027-01-02",
+    "heure": 18,
+    "sujet": "Analyse virale du film « Un monde parfait » d’Clint Eastwood (1993)",
+    "source": "groq+wiki"
   }
 ]
